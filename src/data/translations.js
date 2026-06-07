@@ -1,0 +1,73 @@
+export const TRANSLATIONS = {
+  tr: {
+    nav: { brand: 'SARKAÇ', explore: 'Keşfet', map: 'Hafıza Haritası', access: 'Erişilebilirlik' },
+    hero: {
+      title: 'Zamanın Rayları',
+      sub: 'Tarihin, diplomasi ve doğanın kesiştiği sessiz yerleşke.',
+      scroll: 'KOLEKSİYONU KEŞFET',
+      cta: 'HAFIZA HARİTASINA GEÇİŞ YAP',
+      gridTitle: 'Yerleşke Hafızası',
+      gridSub: 'Geçmişin İzlerini Taşıyan Mekanlar',
+      exhibitionTitle: 'Dijital Sergi Odası',
+      exhibitionSub: 'Tarih ve Teknolojinin Kesiştiği 3D Kültür Havzası',
+      exhibitionCta: 'SERGİ ODASINA GİR',
+    },
+    map: { title: 'Hafıza Haritası', sub: "Karaağaç Yerleşkesi'nin gizemlerini ve tarihi noktalarını keşfedin.", back: 'Haritaya Dön' },
+    ui: { back: 'Geri Dön', explore: 'İncele', sfx: 'Ortam Sesi', close: 'Kapat', pastMode: 'Geçmişi Göster', modernMode: 'Modern Görünüm' },
+    locations: {
+      station: {
+        title: 'Tarihi Edirne Gar Binası',
+        sub: "AVRUPA'NIN SON DURAĞI",
+        desc: "Mimar Kemaleddin'in 1914'te tamamladığı bu görkemli yapı, Şark Ekspresi'nin en önemli duraklarından biriydi. Raylar artık sessiz ama duvarlarda hala veda kokan mendillerin ve buharlı trenlerin fısıltısı var.",
+        sfx: 'Uzak tren düdükleri, vagon gıcırtıları, kalabalık uğultusu.',
+      },
+      lozan_monument: {
+        title: 'Lozan Anıtı',
+        sub: 'BARIŞIN SÜTUNLARI',
+        desc: "Bağımsızlığın ve diplomasinin simgesi. Anadolu, Trakya ve Karaağaç'ı temsil eden üç görkemli sütun, bir milletin sınırlarının yeniden çizildiği tarihi anı onurlandırıyor.",
+        sfx: 'Diplomatik tören havası, rüzgar fısıltısı, hafif yankı.',
+      },
+      nature_museum: {
+        title: 'Doğa Tarihi Müzesi',
+        sub: 'MİLYON YILLIK TANIKLIK',
+        desc: "Trakya'nın biyolojik mirası burada hayat buluyor. Fosiller ve korunmuş canlılarla doğanın derinliklerine yolculuk yapın.",
+        sfx: 'Gece kuşları, orman hışırtısı, karanlık mağara akustiği.',
+      },
+      koman_museum: {
+        title: 'İlhan Koman Müzesi',
+        sub: 'DEMİR VE FORM',
+        desc: "Edirneli büyük sanatçı İlhan Koman'ın vizyonuyla şekillenen modern bir bellek alanı. Sanatın fizikle dansına tanık olun.",
+        sfx: 'Metal çınlamaları, atölye yankıları.',
+      },
+      lozan_museum: {
+        title: 'Milli Mücadele ve Lozan Müzesi',
+        sub: 'BİR MİLLETİN DOĞUŞU',
+        desc: "Karaağaç'ın Türkiye'ye geçiş hikayesini belgeler, dönemin diplomatik atmosferi ve milli mücadelenin ruhu eşliğinde sunan tarihi arşiv merkezi.",
+        sfx: 'Eski daktilo sesleri, kağıt hışırtısı, derin düşünceli yankılar.',
+      },
+    },
+  },
+  en: {
+    nav: { brand: 'SARKAÇ', explore: 'Explore', map: 'Map', access: 'Accessibility' },
+    hero: {
+      title: 'Rails of Time',
+      sub: 'The silent campus where history, diplomacy, and nature meet.',
+      scroll: 'EXPLORE THE COLLECTION',
+      cta: 'ENTER MEMORY MAP',
+      gridTitle: 'Campus Memory',
+      gridSub: 'Places Bearing the Traces of the Past',
+      exhibitionTitle: 'Digital Exhibition Room',
+      exhibitionSub: 'Where History Meets Contemporary 3D Art',
+      exhibitionCta: 'ENTER EXHIBITION',
+    },
+    map: { title: 'Memory Map', sub: 'Explore the landmarks and hidden gems at the heart of Karaağaç.', back: 'Back to Map' },
+    ui: { back: 'Back', explore: 'Inspect', sfx: 'Ambient Sound', close: 'Close', pastMode: 'Show Past', modernMode: 'Modern View' },
+    locations: {
+      station: { title: 'Historic Edirne Station Building', sub: "EUROPE'S LAST STOP", desc: 'Completed in 1914 by Architect Kemaleddin, this grand structure was a key stop for the Orient Express.', sfx: 'Distant train whistles, wagon creaks, station murmurs.' },
+      lozan_monument: { title: 'Lozan Monument', sub: 'COLUMNS OF PEACE', desc: 'Symbol of independence and diplomacy. Three majestic columns represent Anatolia, Thrace, and Karaağaç.', sfx: 'Ceremonial atmosphere, wind whispers.' },
+      nature_museum: { title: 'Natural History Museum', sub: 'MILLION-YEAR WITNESS', desc: 'Biological heritage of Thrace comes to life. A journey into nature with fossils and preserved lifeforms.', sfx: 'Night birds, forest rustle, dark echoes.' },
+      koman_museum: { title: 'Ilhan Koman Museum', sub: 'IRON AND FORM', desc: 'A modern memory space shaped by the vision of Edirne-born artist Ilhan Koman.', sfx: 'Metal rings, workshop echoes.' },
+      lozan_museum: { title: 'National Struggle and Lausanne Museum', sub: 'BIRTH OF A NATION', desc: "The historical archive center presenting the story of Karaağaç's transition to Turkey.", sfx: 'Old typewriter sounds, paper rustling, deep echoes.' },
+    },
+  },
+};

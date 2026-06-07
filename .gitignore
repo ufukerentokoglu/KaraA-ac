@@ -1,0 +1,4 @@
+node_modules
+dist
+*.rtf
+.DS_Store

@@ -1,0 +1,42 @@
+export const LOCATIONS = [
+  {
+    id: 'station',
+    x: 30,
+    y: 40,
+    img: 'https://www.trakyagezi.com/wp-content/uploads/2017/07/TarihiEdirneTrenGar%C4%B1.jpg',
+    archiveImg: 'https://images.unsplash.com/photo-1541339907198-e08759dfc1fd?q=80&w=2070&auto=format&fit=crop',
+    imgClass: 'object-cover object-[center_85%]',
+  },
+  {
+    id: 'lozan_monument',
+    x: 50,
+    y: 65,
+    img: 'https://ayder.com.tr/uploads/p/o/zqyxoygmfeqa.webp?v=1777437285',
+    archiveImg: 'https://images.unsplash.com/photo-1524661135-423995f22d0b?q=80&w=2074&auto=format&fit=crop',
+    imgClass: 'object-cover object-center',
+  },
+  {
+    id: 'koman_museum',
+    x: 80,
+    y: 60,
+    img: 'https://adminweb.edirne.bel.tr/Upload/431665,ilhan-koman-heykel-ve-resim-muzesi-1jpg_20241101121505335.webp',
+    archiveImg: 'https://images.unsplash.com/photo-1574169208507-84376144848b?q=80&w=2079&auto=format&fit=crop',
+    imgClass: 'object-cover object-center',
+  },
+  {
+    id: 'lozan_museum',
+    x: 45,
+    y: 80,
+    img: 'https://cdn.edirnejethaber.com/news/280.jpg',
+    archiveImg: 'https://images.unsplash.com/photo-1474487548417-781cb71495f3?q=80&w=2184&auto=format&fit=crop',
+    imgClass: 'object-cover object-center',
+  },
+  {
+    id: 'nature_museum',
+    x: 65,
+    y: 45,
+    img: 'https://cdn.kulturenvanteri.com/wp-content/uploads/2023/04/Doga-Tarihi-Muzesi.jpeg',
+    archiveImg: 'https://images.unsplash.com/photo-1532009230745-f52f40cf4794?q=80&w=2070&auto=format&fit=crop',
+    imgClass: 'object-cover object-center',
+  },
+];
