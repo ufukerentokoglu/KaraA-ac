@@ -1,0 +1,19 @@
+SERGİ TABLOLARI — RESİM KLASÖRÜ
+================================
+
+Resimlerini bu klasöre (public/sergi/) at.
+Aşağıdaki dosya adlarını kullanırsan otomatik olarak doğru tabloya bağlanır:
+
+  1) bilet.jpg     → Şark Ekspresi Orijinal Bileti (1914)
+  2) saat.jpg      → Köstekli İstasyon Saati (1905)
+  3) kalem.jpg     → Lozan Barış Dolma Kalemi (1923)
+  4) heykel.jpg    → İlhan Koman Metal Formu (1975)
+  5) lamba.jpg     → İstasyon Gaz Lambası (1898)
+
+Notlar:
+- Uzantı .jpg / .png / .webp olabilir. Farklı uzantı kullanırsan bana söyle,
+  veri dosyasındaki adı ona göre güncellerim.
+- Adları yukarıdaki gibi koyarsan ekstra bir şey yapmana gerek yok.
+- Kare veya dikey (portre) görseller çerçevede daha iyi durur.
+
+Resimleri attıktan sonra bana "yükledim" de; tabloları bu dosyalara bağlayayım.
